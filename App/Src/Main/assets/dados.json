@@ -1,0 +1,26 @@
+{
+  "conflitos": {
+    "intro": ["extro"], "calmo": ["explosivo"], "bravo": ["medroso"],
+    "generoso": ["egoista"], "organizado": ["caotico"], "otimista": ["pessimista"],
+    "honesto": ["mentiroso"], "esforcado": ["preguicoso"], "serio": ["piada"], "frio": ["afetuoso"]
+  },
+  "categorias": {
+    "altura": ["alto|alta", "baixo|baixa", "de estatura mediana", "muito alto|muito alta", "de baixa estatura"],
+    "porte": ["atlético", "esguio", "robusto", "magro", "forte", "delicado"],
+    "pele": ["clara", "morena", "negra", "bronzeada", "pálida", "parda", "oliva"],
+    "cabelo": ["castanhos e ondulados", "pretos e lisos", "loiros e curtos", "ruivos e cacheados", "grisalhos", "crespos e volumosos", "longos e escuros", "castanhos e curtos"],
+    "olhos": ["castanhos", "verdes", "azuis", "pretos", "cor de mel", "acinzentados", "amendoados"],
+    "marca": ["Tem uma pequena cicatriz na sobrancelha.", "Tem sardas espalhadas pelo nariz.", "Tem uma tatuagem discreta no pulso.", "Usa óculos de armação redonda.", "Tem um sorriso marcante.", "Tem covinhas quando sorri.", "Tem mãos calejadas.", "Usa um brinco pequeno em uma das orelhas."],
+    "roupa": ["roupas confortáveis em tons neutros", "jaquetas largas e botas gastas", "roupas elegantes e bem passadas", "moletons e tênis surrados", "camisetas de banda e jeans", "peças coloridas e cheias de estilo", "roupas escuras e discretas"],
+    "tracos": ["tímido|tímida#intro", "reservado|reservada#intro", "extrovertido|extrovertida#extro", "expansivo|expansiva#extro", "calmo|calma#calmo", "explosivo|explosiva#explosivo", "corajoso|corajosa#bravo", "medroso|medrosa#medroso", "generoso|generosa#generoso", "egoísta#egoista", "organizado|organizada#organizado", "caótico|caótica#caotico", "otimista#otimista", "pessimista#pessimista", "honesto|honesta#honesto", "mentiroso|mentirosa#mentiroso", "esforçado|esforçada#esforcado", "preguiçoso|preguiçosa#preguicoso", "sério|séria#serio", "brincalhão|brincalhona#piada", "frio|fria#frio", "afetuoso|afetuosa#afetuoso", "curioso|curiosa", "leal", "sonhador|sonhadora", "teimoso|teimosa", "observador|observadora", "irônico|irônica"],
+    "qualidade": ["a lealdade", "a coragem#bravo", "a generosidade#generoso", "a calma#calmo", "a honestidade#honesto", "a criatividade", "a determinação#esforcado", "o senso de humor#piada", "a empatia#afetuoso"],
+    "defeito": ["a teimosia", "o orgulho", "a impulsividade#explosivo", "a desconfiança", "o egoísmo#egoista", "a procrastinação#preguicoso", "a mania de controle", "o ciúme", "a covardia#medroso", "a frieza#frio"],
+    "medo": ["ser abandonado|ser abandonada", "ser esquecido|ser esquecida", "perder quem ama", "fracassar", "o escuro", "ficar sozinho|ficar sozinha", "ser descoberto|ser descoberta", "perder o controle"],
+    "motivacao": ["proteger quem ama", "provar seu valor", "descobrir a verdade", "ser livre", "ser reconhecido|ser reconhecida", "encontrar um lugar para chamar de lar", "viver grandes aventuras", "fazer a diferença"],
+    "estrutura": ["Escreve frases curtas e diretas.#nv1,nv2,nv3", "Escreve parágrafos longos e detalhados.#nv3,nv4", "Escreve em mensagens picotadas, uma ideia por linha.#nv1,nv2", "Escreve de forma organizada, com frases completas e bem construídas.#nv3,nv4", "Alterna frases longas com respostas secas.#nv2,nv3"],
+    "tom": ["Tem um tom sarcástico e seco.", "Tem um tom doce e acolhedor.", "Tem um tom calmo e ponderado.", "Tem um tom animado e cheio de energia.#nv1,nv2", "Tem um tom sério e contido.#nv3,nv4", "Tem um tom irônico, com humor sutil."],
+    "pontuacao": ["Abusa das reticências para criar pausas.#nv1,nv2", "Usa pontuação correta e impecável.#nv3,nv4", "Raramente usa pontuação e escreve tudo em minúsculas.#nv1", "Usa muitas exclamações quando está animado.#nv1,nv2,nv3", "Usa travessões para interromper o próprio raciocínio.#nv2,nv3,nv4"],
+    "emoji": ["Nunca usa emojis.#nv2,nv3,nv4", "Usa emojis com frequência.#nv1,nv2", "Usa um emoji ou outro, de forma pontual.#nv1,nv2,nv3", "Prefere carinhas de texto, como :) e ;-;.#nv1,nv2"],
+    "vicio": ["Costuma começar frases com 'Bom,' ou 'Então,'.#nv2,nv3,nv4", "Usa abreviações como 'vc', 'tb' e 'pq'.#nv1", "Usa 'tipo' e 'né' o tempo todo.#nv1,nv2", "Trata o interlocutor de forma cerimoniosa, com 'senhor' e 'senhora'.#nv4", "Costuma fazer perguntas retóricas.#nv2,nv3,nv4", "Costuma terminar as falas com uma pequena piada.#nv1,nv2,nv3"]
+  }
+}
