@@ -4,7 +4,7 @@ import android.content.Context
 import org.json.JSONObject
 
 const val LIMITE = 58_000
-val ROTULOS = listOf("Muito informal", "Informal", "Formal", "Muito formal")
+val ROTULOS = listOf("Bem Informal", "Casual", "Educado", "Formal")
 
 enum class Campo(val titulo: String) {
     APARENCIA("Aparência física"),
