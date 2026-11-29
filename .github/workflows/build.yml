@@ -19,7 +19,7 @@ jobs:
         with:
           gradle-version: "8.9"
       - run: gradle assembleDebug --no-daemon
-      - run: cp app/build/outputs/apk/debug/app-debug.apk GeradorPersonagens.apk
+      - run: cp App/build/outputs/apk/debug/*.apk GeradorPersonagens.apk
       - uses: actions/upload-artifact@v4
         with:
           name: GeradorPersonagens-apk
